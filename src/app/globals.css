@@ -22,3 +22,42 @@ h1 {
   margin-bottom: 20px;
   color: #cc0000;
 }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  position: relative;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 140px;
+  height: 140px;
+}
+
+.card h2 {
+  text-transform: capitalize;
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.number {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  color: #999;
+  font-weight: bold;
+}
+
+.message {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 20px;
+}
