@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 
 type Pokemon = {
   name: string;
@@ -32,7 +33,7 @@ export default function PokemonList({ pokemons }: Props) {
         {filteredPokemons.map((pokemon) => {
           const id = pokemon.url.split("/")[6];
           return (
-            <div className="card" key={id}>
+            <Link href={"/pokemon/" + id} className="card" key={id}>
               <span className="number">#{id}</span>
               <img
                 src={
@@ -43,7 +44,7 @@ export default function PokemonList({ pokemons }: Props) {
                 alt={pokemon.name}
               />
               <h2>{pokemon.name}</h2>
-            </div>
+            </Link>
           );
         })}
       </div>
